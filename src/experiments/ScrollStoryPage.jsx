@@ -102,8 +102,8 @@ function ScrollStoryPage({ viewer, viewerElementRef, onNavigate }) {
         },
         rotation: {
           x: initial.rotation.x - Math.PI / 2,
-          y: initial.rotation.y + Math.PI,
-          z: initial.rotation.z,
+          y: initial.rotation.y,
+          z: initial.rotation.z + Math.PI,
         },
         scale: {
           x: initial.scale.x * 0.94,
