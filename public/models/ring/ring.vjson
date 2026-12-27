@@ -1,0 +1,4028 @@
+{
+  "version": "0.22.3",
+  "type": "ViewerApp",
+  "metadata": {
+    "generator": "WebGiViewerApp",
+    "version": 2
+  },
+  "plugins": [
+    {
+      "sceneEnvironmentRotation": 0,
+      "sceneEnvironmentIntensity": 1,
+      "sceneEnvironmentFixedDirection": true,
+      "tonemapBackground": false,
+      "tonemapGround": false,
+      "gemEnvironmentRotation": null,
+      "gemEnvironmentIntensity": null,
+      "groundHidden": false,
+      "backgroundImageOff": true,
+      "backgroundColorHex": "#fafafa",
+      "type": "SimpleBackgroundEnvUiPlugin2"
+    },
+    {
+      "enabled": true,
+      "autoFocus": false,
+      "type": "Picking"
+    },
+    {
+      "exportOptions": {
+        "compress": true,
+        "name": "RG-TM-BST-4ST-PE-020",
+        "viewerConfig": true,
+        "encodeUint16Rgbe": false,
+        "convertMeshToIndexed": false,
+        "embedUrlImagePreviews": false,
+        "embedUrlImages": false,
+        "onlyVisible": false,
+        "dracoOptions": {
+          "encodeSpeed": 5,
+          "method": 1,
+          "quantizationVolume": "mesh",
+          "quantizationBits": {
+            "POSITION": 14,
+            "NORMAL": 10,
+            "COLOR": 8,
+            "TEX_COORD": 12,
+            "GENERIC": 12
+          }
+        },
+        "encrypt": false,
+        "encryptKey": "",
+        "ignoreInvalidMorphTargetTracks": true,
+        "ignoreEmptyTextures": true,
+        "mergeMetalnessRoughnessMaps": false
+      },
+      "type": "AssetExporterPlugin"
+    },
+    {
+      "type": "GLTFDracoExportPlugin"
+    },
+    {
+      "loader": 0,
+      "loadingTextHeader": "Loading Files",
+      "errorTextHeader": "Error Loading Files",
+      "showFileNames": true,
+      "showProcessStates": true,
+      "showProgress": true,
+      "hideOnOnlyErrors": true,
+      "hideOnFilesLoad": true,
+      "hideOnSceneObjectLoad": false,
+      "minimizeOnSceneObjectLoad": true,
+      "showOnFilesLoading": true,
+      "showOnSceneEmpty": true,
+      "hideDelay": 500,
+      "backgroundOpacity": 0.5,
+      "backgroundBlur": 24,
+      "background": "#ffffff",
+      "textColor": "#222222",
+      "logoImage": "data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Generator:%20Adobe%20Illustrator%2024.2.1,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200)%20--%3e%3csvg%20version='1.1'%20id='Layer_2_1_'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20x='0px'%20y='0px'%20viewBox='0%200%201869.2%20653.9'%20style='enable-background:new%200%200%201869.2%20653.9;'%20xml:space='preserve'%3e%3cstyle%20type='text/css'%3e%20.st0{fill:%23191919;}%20%3c/style%3e%3cg%20id='Layer_1-2'%3e%3cg%3e%3cg%3e%3cg%3e%3cg%3e%3cpath%20class='st0'%20d='M144.3,217.8c0-5-1.6-9.4-4.8-13.2c-3.2-3.8-7.3-6.2-12.3-7.4l84.8-34.9V552c0,26.2-6.7,49.6-20.2,70.1%20c-13.4,20.5-33.7,31.1-60.9,31.8c-30.6-1.8-52.4-17.3-65.7-46.5c-5.3-12.1-7.9-24.5-7.9-37.3h6.8c0,12.1,2.4,23.5,7.2,34.2%20c5.2,9.3,13.4,15.4,24.5,18.1c11.1,2.7,21,1.7,29.9-3.1c6.2-3.9,10.5-10.4,13.2-19.5c2.6-9.1,4.2-18.2,4.6-27.4%20c0.5-9.1,0.7-15.6,0.7-19.5L144.3,217.8L144.3,217.8z'/%3e%3cpath%20class='st0'%20d='M506.2,320.4c0,0.5-0.5,0.8-1.4,1h1.4v6.8H306.1c-0.7,26.7,5.3,53.2,18,79.5%20c12.6,26.3,33.6,42.9,62.8,49.8c36,4.6,68.4-4.3,97.1-26.7c5-4.6,9.6-9.6,13.7-15c0.5-0.7,1.1-1.1,2-1.4c0.9-0.2,1.8,0,2.7,0.7%20c0.7,0.5,1.1,1.1,1.4,2c0.2,0.9,0,1.8-0.7,2.7c-4.3,5.5-9,10.7-14,15.7c-27.1,30.1-61.2,48.1-102.3,54%20c-46.1,1.6-82.3-14.5-108.6-48.4S237.8,370,236,329c-1.4-32.8,5.4-63.5,20.2-92.2c14.8-28.6,38-49.4,69.4-62.4%20c25.8-9.6,52.1-12.4,79-8.6c37.8,8,65.3,29.1,82.4,63.3C500.5,258.1,506.8,288.5,506.2,320.4L506.2,320.4z%20M306.1,321.5h129.3%20c0.2-0.5,0.3-0.8,0.3-1c10.7-28.3,16.4-55.9,17.1-82.8c-1.1-32.8-17.7-54.3-49.6-64.3c-37.6-7.3-65.6,5.8-83.8,39.3%20c-10.7,29.4-15.2,60-13.3,91.7V321.5z'/%3e%3cpath%20class='st0'%20d='M1016.1,179.5c1.4-3.9,1-7.5-1-10.8c-2-3.3-5.3-5.1-9.6-5.3h41.4c-11.2,0.9-19,6.5-23.6,16.8L905.6,486%20l1.7,4.5h-72.8l-69.1-180.2L697.7,486l1.7,4.5h-72.8L507.9,181.3c-4.6-10.5-12.5-16.4-23.9-17.8h106.7%20c-4.1,0.5-7.2,2.3-9.4,5.6c-2.2,3.3-2.6,7-1.2,11.1l114.2,296.2L761.6,301l-45.8-119.7c-4.6-10.5-12.5-16.4-23.9-17.8h106.7%20h-0.3c-3.2,0.5-5.8,1.9-7.9,4.3c-2,2.4-3.1,5.1-3.1,8c0,1.4,0.2,2.9,0.7,4.4l10.3,26l3.4,9.6l100.5,260.6L1016.1,179.5%20L1016.1,179.5z'/%3e%3cpath%20class='st0'%20d='M1293.8,320.4c0,0.5-0.5,0.8-1.4,1h1.4v6.8h-200.1c-0.7,26.7,5.3,53.2,17.9,79.5%20c12.7,26.3,33.6,42.9,62.8,49.8c36,4.6,68.4-4.3,97.1-26.7c5-4.6,9.6-9.6,13.7-15c0.4-0.7,1.1-1.1,2.1-1.4%20c0.9-0.2,1.8,0,2.7,0.7c0.7,0.5,1.1,1.1,1.4,2c0.2,0.9,0,1.8-0.7,2.7c-4.3,5.5-9,10.7-14,15.7c-27.1,30.1-61.2,48.1-102.3,54%20c-46.1,1.6-82.2-14.5-108.6-48.4c-26.3-33.9-40.4-71.3-42.2-112.3c-1.4-32.8,5.3-63.5,20.2-92.2c14.8-28.6,38-49.4,69.4-62.4%20c25.8-9.6,52.1-12.4,79-8.6c37.8,8,65.3,29.1,82.4,63.3C1288.1,258.1,1294.5,288.5,1293.8,320.4L1293.8,320.4z%20M1093.7,321.5%20H1223c0.2-0.5,0.3-0.8,0.3-1c10.7-28.3,16.4-55.9,17.1-82.8c-1.2-32.8-17.7-54.3-49.6-64.3c-37.6-7.3-65.6,5.8-83.8,39.3%20c-10.7,29.4-15.2,60-13.3,91.7V321.5z'/%3e%3cpath%20class='st0'%20d='M1390.6,472.3c0,4.8,1.6,8.9,4.8,12.3c3.2,3.4,7.2,5.4,12,5.8h-101.6c4.8-0.5,8.8-2.3,12-5.6%20c3.2-3.3,4.8-7.4,4.8-12.1V52.7c0-4.8-1.6-8.9-4.8-12.5c-3.2-3.5-7.2-5.6-12-6.3L1390.6,0V472.3z'/%3e%3c/g%3e%3cpath%20class='st0'%20d='M32.9,223v248.1l68.1-22.2V169.3l-84.8,34.2c5,0.7,9.1,2.9,12.1,6.5S32.9,218,32.9,223z'/%3e%3c/g%3e%3cg%3e%3cpath%20class='st0'%20d='M117.1,32.9l-25-19c-0.1-0.1-0.2-0.1-0.3-0.2c0,0,0,0-0.1,0c-0.1-0.1-0.3-0.1-0.4-0.1H25.8%20c-0.1,0-0.3,0-0.4,0.1c0,0,0,0,0,0c-0.1,0.1-0.2,0.1-0.3,0.2l-25,19H117.1z'/%3e%3cpath%20class='st0'%20d='M0.9,36.8l37.7,33.4c0,0,0,0,0,0l19.1,16.9c0,0,0,0,0.1,0c0.1,0.1,0.2,0.1,0.3,0.2c0,0,0,0,0,0s0,0,0,0%20c0,0,0,0,0,0c0.1,0.1,0.3,0.1,0.4,0.1s0.3,0,0.4-0.1c0,0,0,0,0,0c0,0,0,0,0,0c0,0,0,0,0,0c0.1,0,0.2-0.1,0.3-0.2c0,0,0,0,0.1,0%20l56.8-50.4L0.9,36.8L0.9,36.8z'/%3e%3c/g%3e%3c/g%3e%3cg%3e%3cpath%20class='st0'%20d='M1568.5,373.5c-3.2,0-4.2-1.2-4.2-3.5c0-3.4,1.6-6.1,4.2-6.1c3.4,0,9.1,1.8,17.6,1.8%20c14.8,0,25.7-11.6,25.7-30.8c0-7.5-1.8-20.3-16.4-20.3c-11.3,0-17.8,8.9-22.5,20.7c-1.6,3.5-3.2,4.7-5.7,4.7%20c-3.4,0-7.7-2.8-7.7-8.1c0-10.3,15.4-22.5,36.5-22.5c15.4,0,34.9,6.1,34.9,27.6c0,20-19.2,29.6-33.4,30.8v0.8%20c12.4,2.2,26.9,10.9,26.9,28.4c0,29-23.7,40.7-48.2,40.7c-27.4,0-37.9-14-37.9-23.1c0-6.3,4.9-10.3,9.3-10.3c3.2,0,4.3,2,5.3,5.7%20c4.2,15,10.7,22.5,24.1,22.5s27.3-10.1,27.3-37.9c0-8.9-3.9-22.7-19.9-22.7C1576.8,371.9,1571,373.5,1568.5,373.5L1568.5,373.5z'%20/%3e%3cpath%20class='st0'%20d='M1745,294.3l0.8,0.6l-30.4,123.6c-1.6,5.9-1.8,10.3,1.6,10.3c5.1,0,13.4-13.2,16.8-19.9l3.9,2.8%20c-6.3,14.2-16.4,26.3-29.8,26.3c-9.5,0-11.1-8.1-7.7-21.3c1.8-6.5,3.6-13.2,5.1-19.8h-0.4c-10.9,19.9-26.7,41.1-48.2,41.1%20c-14.8,0-18-12.4-18-24.7c0-22.5,19.2-71.1,62.8-71.1c6.1,0,12.2,2,15.4,4l8.5-35.7c1.4-5.9,1.2-7.1-3.4-7.5l-10.9-1.2l0.8-3.4%20L1745,294.3L1745,294.3z%20M1665.8,428.6c17.4,0,39.3-37.3,45.2-60c1.2-5.3,3.4-12.2,4.5-17c-2.2-1.4-7.1-3.4-12.8-3.4%20c-29.6,0-46,46.6-46,66.7C1656.7,424.2,1659.9,428.6,1665.8,428.6L1665.8,428.6z'/%3e%3c/g%3e%3cpath%20class='st0'%20d='M1742.6,493.5h-184.3c-67.5,0-124.8-52.1-128.4-119.5c-4-73,54.3-133.6,126.4-133.6h184.2%20c69.4,0,127.5,54.9,128.8,124.3C1870.4,435.5,1813.2,493.5,1742.6,493.5L1742.6,493.5z%20M1556.2,247.8%20c-67.9,0-122.7,57.1-118.9,125.8c3.5,63.5,57.3,112.5,120.9,112.5h182.3c65.3,0,120.1-51.7,121.2-116.9%20c1.2-66.7-52.7-121.3-119.1-121.3H1556.2L1556.2,247.8z'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e",
+      "enabled": true,
+      "type": "LoadingScreenPlugin"
+    },
+    {
+      "enabled": false,
+      "type": "CannonPhysics"
+    },
+    {
+      "enabled": true,
+      "type": "GBuffer",
+      "pass": {}
+    },
+    {
+      "maxFrameCount": 32,
+      "jitter": true,
+      "type": "Progressive",
+      "passes": {
+        "progressive": {
+          "enabled": true
+        }
+      }
+    },
+    {
+      "extension": {
+        "enabled": false,
+        "aberrationIntensity": 0.01
+      },
+      "enabled": true,
+      "type": "ChromaticAberration"
+    },
+    {
+      "extension": {
+        "toneMapping": 4,
+        "tonemapBackground": false,
+        "clipBackground": false,
+        "exposure": 1,
+        "saturation": 1,
+        "contrast": 1.03
+      },
+      "enabled": true,
+      "type": "Tonemap"
+    },
+    {
+      "extension": {
+        "enabled": false,
+        "lutBackground": true,
+        "intensity": 1
+      },
+      "enabled": true,
+      "type": "LUTPlugin1"
+    },
+    {
+      "extension": {
+        "enabled": false,
+        "power": 0.5,
+        "bgcolor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "isColor": true
+        }
+      },
+      "enabled": true,
+      "type": "Vignette"
+    },
+    {
+      "extension": {
+        "enabled": false,
+        "grainMultiply": false,
+        "grainIntensity": 10
+      },
+      "enabled": true,
+      "type": "FilmicGrain"
+    },
+    {
+      "extension": {},
+      "enabled": true,
+      "type": "GammaCorrection"
+    },
+    {
+      "type": "SSReflection",
+      "passes": {
+        "ssr": {
+          "intensity": 4,
+          "boost": {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "isVector3": true
+          },
+          "objectRadius": 0.9992221053041818,
+          "autoRadius": true,
+          "power": 1.1,
+          "tolerance": 0.6047234888343271,
+          "stepCount": 16,
+          "lowQualityFrames": 0,
+          "maskFrontRays": true,
+          "maskFrontFactor": -0.2,
+          "enabled": true
+        }
+      }
+    },
+    {
+      "type": "SSAO",
+      "passes": {
+        "ssao": {
+          "bilateralPass": {
+            "smoothEnabled": true,
+            "edgeSharpness": 0.1,
+            "enabled": true
+          },
+          "parameters": {
+            "intensity": 0.25,
+            "occlusionWorldRadius": 1,
+            "bias": 0.001,
+            "falloff": 1.3,
+            "useSmallScaleAO": false,
+            "intensitySmallAO": 0.2,
+            "autoRadius": false,
+            "projScale": 4641.519050268257
+          },
+          "enabled": true
+        }
+      }
+    },
+    {
+      "enabled": true,
+      "type": "FrameFade",
+      "pass": {
+        "enabled": true
+      }
+    },
+    {
+      "autoIncrementTime": true,
+      "loopAnimations": true,
+      "loopRepetitions": "Infinity",
+      "timeScale": 1,
+      "animationSpeed": 1,
+      "animateOnScroll": false,
+      "animateOnDrag": false,
+      "dragAxis": "y",
+      "autoplayOnLoad": false,
+      "syncMaxDuration": false,
+      "type": "GLTFAnimation"
+    },
+    {
+      "enabled": true,
+      "type": "AnisotropyPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "TriplanarUVMappingPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "UVMappingPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "ThinFilmLayerPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "FragmentClippingExtensionPlugin1"
+    },
+    {
+      "enabled": true,
+      "type": "FlatMaterialExtensionPlugin1"
+    },
+    {
+      "enabled": true,
+      "type": "NoiseBumpMaterialPlugin"
+    },
+    {
+      "enabled": true,
+      "bicubicFiltering": true,
+      "type": "CustomBumpMapPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "ClearcoatTintPlugin"
+    },
+    {
+      "enabled": false,
+      "type": "VelocityBuffer",
+      "pass": {}
+    },
+    {
+      "enabled": true,
+      "type": "TAA",
+      "pass": {
+        "feedBack": {
+          "x": 0.88,
+          "y": 0.97,
+          "isVector2": true
+        },
+        "enabled": true
+      }
+    },
+    {
+      "cameraViews": [
+        {
+          "position": {
+            "x": 0.30837988025546637,
+            "y": 6.9911997907193575,
+            "z": 47.103933584731315,
+            "isVector3": true
+          },
+          "target": {
+            "x": 0.13015408444623702,
+            "y": -0.5863361168954533,
+            "z": 0.21349814402798212,
+            "isVector3": true
+          },
+          "quaternion": {
+            "x": -0.08002153562084337,
+            "y": 0.0018943445880633084,
+            "z": 0.00015207632670085844,
+            "w": 0.9967913232809837,
+            "isQuaternion": true
+          },
+          "up": {
+            "x": -0.0006063534517274395,
+            "y": 0.9871930614193459,
+            "z": -0.15952896859502078,
+            "isVector3": true
+          },
+          "duration": 1,
+          "name": "#view12",
+          "serializableClassId": "CameraView"
+        }
+      ],
+      "viewLooping": false,
+      "viewPauseTime": 200,
+      "animEase": "easeInOutSine",
+      "animDuration": 1000,
+      "rotationOffset": 0.25,
+      "interpolateMode": "spherical",
+      "splineCurve": "chordal",
+      "seekOnScroll": false,
+      "type": "CameraViews"
+    },
+    {
+      "enabled": false,
+      "rdLight": {
+        "object": {
+          "uuid": "03a39a58-b527-469d-87df-b6c2ae0547d0",
+          "type": "DirectionalLight",
+          "castShadow": true,
+          "layers": 0,
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "color": 13430527,
+          "intensity": 1,
+          "shadow": {
+            "bias": -0.001,
+            "radius": 2,
+            "mapSize": [
+              1024,
+              1024
+            ],
+            "camera": {
+              "uuid": "c3a10feb-dcee-48eb-bda7-d5e2323dac46",
+              "type": "OrthographicCamera",
+              "layers": 1,
+              "up": [
+                0,
+                1,
+                0
+              ],
+              "zoom": 1,
+              "left": -2,
+              "right": 2,
+              "top": 2,
+              "bottom": -2,
+              "near": -2,
+              "far": 9,
+              "view": {
+                "enabled": true,
+                "fullWidth": 1024,
+                "fullHeight": 1024,
+                "offsetX": -0.25,
+                "offsetY": 0.375,
+                "width": 1024,
+                "height": 1024
+              }
+            }
+          },
+          "target": "bb7b6c89-95de-4cd0-bfe3-5fedb10f2cf8"
+        },
+        "userData": {},
+        "type": "DirectionalLight2",
+        "target": [
+          0,
+          0,
+          -1
+        ],
+        "shadowParams": {
+          "enabled": true,
+          "radius": 2,
+          "width": 1024,
+          "height": 1024,
+          "bias": -0.001,
+          "normalBias": 0,
+          "near": 1.5,
+          "far": 4,
+          "frustumSize": 4
+        },
+        "randomParams": {
+          "focus": 1,
+          "spread": 0.01,
+          "distanceScale": 50,
+          "minDistanceScale": {
+            "x": 10,
+            "y": 10,
+            "z": 10,
+            "isVector3": true
+          },
+          "normalDirection": {
+            "x": 0.010203019316098974,
+            "y": 0.9998958929776994,
+            "z": 0.010203019316098974,
+            "isVector3": true
+          },
+          "direction": {
+            "x": -0.9,
+            "y": 0.5,
+            "z": -1,
+            "isVector3": true
+          }
+        }
+      },
+      "lightLayers": 1,
+      "type": "RandomizedDirectionalLight"
+    },
+    {
+      "enabled": false,
+      "worldRadius": 100,
+      "tripodHeight": 10,
+      "originPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "isVector3": true
+      },
+      "type": "HDRiGroundPlugin"
+    },
+    {
+      "enableEdit": false,
+      "focalPoint": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "isVector3": true
+      },
+      "crossFadeTime": 200,
+      "enabled": false,
+      "type": "DepthOfField",
+      "pass": {
+        "nearFarBlurScale": {
+          "x": 0.25,
+          "y": 0.25,
+          "isVector2": true
+        },
+        "focalDepthRange": {
+          "x": 0.5,
+          "y": 1.5,
+          "isVector2": true
+        },
+        "enabled": false
+      }
+    },
+    {
+      "enabled": false,
+      "radius": 0.015,
+      "intensity": 1,
+      "tolerance": 1.5,
+      "onlySSCSDebug": false,
+      "stepCount": 2,
+      "type": "SSContactShadows"
+    },
+    {
+      "type": "SSGI",
+      "passes": {
+        "ssrtgi": {
+          "bilateralPass": {
+            "smoothEnabled": true,
+            "edgeSharpness": 0.1,
+            "enabled": true
+          },
+          "intensity": 2,
+          "power": 1.1,
+          "autoRadius": true,
+          "objectRadius": 2,
+          "tolerance": 1,
+          "bias": 0.15,
+          "falloff": 0.7,
+          "rayCount": 2,
+          "stepCount": 4,
+          "smoothEnabled": true,
+          "enabled": false
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "type": "NormalBufferPlugin",
+      "pass": {}
+    },
+    {
+      "enabled": false,
+      "type": "SSBevelPlugin",
+      "pass": {
+        "sceneBevel": false,
+        "sceneBevelRadius": 2,
+        "enabled": false
+      }
+    },
+    {
+      "model": "",
+      "groundBelowModel": false,
+      "type": "ModelStagePlugin"
+    },
+    {
+      "enabled": false,
+      "enableEdit": false,
+      "invert": false,
+      "sensitivity": 0.5,
+      "focalPoint": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "isVector3": true
+      },
+      "damping": 0.5,
+      "cameraView": "",
+      "type": "ParallaxCameraControllerPlugin"
+    },
+    {
+      "enabled": false,
+      "type": "Bloom",
+      "pass": {
+        "threshold": 2,
+        "softThreshold": 0.5,
+        "intensity": 0.1,
+        "bloomIterations": 3,
+        "radius": 0.61,
+        "power": 0.2,
+        "enabled": false
+      }
+    },
+    {
+      "bakedShadows": true,
+      "groundReflection": true,
+      "physicalReflections": false,
+      "autoFrustumSize": false,
+      "shadowBaker": {
+        "randomizedLight": {
+          "object": {
+            "uuid": "26aa5140-6a4b-43cf-94a5-2e9c49055e5a",
+            "type": "DirectionalLight",
+            "castShadow": true,
+            "layers": 32,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "color": 16777215,
+            "intensity": 41.57678074024398,
+            "shadow": {
+              "bias": 0.014228227814819916,
+              "radius": 6.5435290904968575,
+              "mapSize": [
+                1024,
+                1024
+              ],
+              "camera": {
+                "uuid": "6f3e15a3-d0b9-4222-bd86-d0d788756b5c",
+                "type": "OrthographicCamera",
+                "layers": 1,
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "zoom": 1,
+                "left": -2,
+                "right": 2,
+                "top": 2,
+                "bottom": -2,
+                "near": -2,
+                "far": 41,
+                "view": {
+                  "enabled": true,
+                  "fullWidth": 1024,
+                  "fullHeight": 1024,
+                  "offsetX": -0.25,
+                  "offsetY": 0.375,
+                  "width": 1024,
+                  "height": 1024
+                }
+              }
+            },
+            "target": "dddadc38-a338-4c43-b27f-22194dd56e27"
+          },
+          "userData": {},
+          "type": "DirectionalLight2",
+          "target": [
+            0.40315981034138104,
+            -0.9128559410572051,
+            0.06446858306233975
+          ],
+          "shadowParams": {
+            "enabled": true,
+            "radius": 6.5435290904968575,
+            "width": 1024,
+            "height": 1024,
+            "bias": 0.014228227814819916,
+            "normalBias": 0,
+            "near": 1.5,
+            "far": 20,
+            "frustumSize": 4
+          },
+          "randomParams": {
+            "focus": 0,
+            "spread": 1,
+            "distanceScale": 36.758315910917325,
+            "minDistanceScale": {
+              "x": 10,
+              "y": 10,
+              "z": 10,
+              "isVector3": true
+            },
+            "normalDirection": {
+              "x": 0,
+              "y": 1,
+              "z": 0,
+              "isVector3": true
+            },
+            "direction": {
+              "x": -0.00754991027012477,
+              "y": 1,
+              "z": -0.00754991027012477,
+              "isVector3": true
+            }
+          }
+        },
+        "maxFrameNumber": 400,
+        "smoothShadow": false,
+        "shadowMapType": 0,
+        "groundMapMode": "aoMap",
+        "alphaVignette": false,
+        "alphaVignetteAxis": "xy",
+        "maxBakeCount": "Infinity"
+      },
+      "material": {
+        "uuid": "9d849fdc-928b-407d-a135-db2f49c8d0c8",
+        "resource": "materials"
+      },
+      "visible": true,
+      "size": 12,
+      "yOffset": 0,
+      "renderToDepth": true,
+      "tonemapGround": false,
+      "limitCameraAboveGround": false,
+      "type": "Ground"
+    },
+    {
+      "enabled": true,
+      "animationDuration": 2000,
+      "animationDistance": 80,
+      "animationPauseDuration": 6000,
+      "rotationDistance": 0.3,
+      "yOffset": 0,
+      "autoStart": true,
+      "autoStartDelay": 30000,
+      "autoStop": true,
+      "autoStartOnObjectLoad": true,
+      "autoStartOnObjectLoadDelay": 3000,
+      "onlyOnOrbitControls": true,
+      "type": "InteractionPromptPlugin"
+    },
+    {
+      "enabled": true,
+      "type": "LayeredMaterialPlugin"
+    },
+    {
+      "enabled": true,
+      "axis": "y",
+      "invertAxis": false,
+      "analog": true,
+      "hourOffset": 0,
+      "minuteOffset": 0,
+      "secondOffset": 0,
+      "hour": ".*hour.*",
+      "minute": ".*minute.*",
+      "second": ".*second.*",
+      "regex": true,
+      "type": "WatchHandsPlugin"
+    },
+    {
+      "envMap": {
+        "uuid": "561f534f-5245-4b2d-ae42-6588b4497184",
+        "resource": "textures"
+      },
+      "envMap2": null,
+      "envMap3": null,
+      "forceSceneEnvMap": false,
+      "type": "Diamond"
+    },
+    {
+      "enabled": true,
+      "type": "GemRefractionPlugin",
+      "pass": {}
+    },
+    {
+      "extension": {
+        "enabled": true,
+        "enableHighlight": false,
+        "enableDynamicSelection": true,
+        "outlineIntensity": 2,
+        "highlightTransparency": 0.84,
+        "outlineColor": {
+          "r": 0.8148465722120952,
+          "g": 0.2541520943200296,
+          "b": 0.13013647668074665,
+          "isColor": true
+        }
+      },
+      "enabled": true,
+      "type": "Outline"
+    },
+    {
+      "enabled": false,
+      "stepCount": 12,
+      "binaryStepCount": 3,
+      "type": "ReliefParallaxMapping"
+    },
+    {
+      "enabled": false,
+      "overCanvas": true,
+      "type": "CSS3DRenderer"
+    },
+    {
+      "enabled": false,
+      "type": "ObjectRotationPlugin"
+    },
+    {
+      "type": "ShapeTubeExtrudePlugin"
+    },
+    {
+      "applyToMap": true,
+      "applyToBumpMap": false,
+      "applyToAlphaMap": true,
+      "inverseAlphaMap": false,
+      "type": "SimpleTextPlugin"
+    },
+    {
+      "enabled": true,
+      "invertAlphaMap": false,
+      "type": "TextureProjectorPlugin",
+      "projectors": [],
+      "inverseAlphaMap": false
+    },
+    {
+      "type": "EngravingControlsPlugin"
+    },
+    {
+      "type": "MaterialLibraryPlugin"
+    },
+    {
+      "convergeMode": true,
+      "mimeType": "video/mp4",
+      "videoFrameRate": 30,
+      "type": "CanvasRecorder"
+    },
+    {
+      "filename": "snapshot.png",
+      "progressiveFrames": 64,
+      "tileRows": 1,
+      "tileColumns": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "w": 1,
+        "isVector4": true
+      },
+      "type": "CanvasSnipper"
+    },
+    {
+      "version": 1,
+      "mode": "full",
+      "scale": 3,
+      "type": "RendererParamsUiPlugin"
+    },
+    {
+      "useNormals": true,
+      "chartOptions": {
+        "fixWinding": false,
+        "maxBoundaryLength": 0,
+        "maxChartArea": 0,
+        "maxCost": 2,
+        "maxIterations": 1,
+        "normalDeviationWeight": 2,
+        "normalSeamWeight": 4,
+        "roundnessWeight": 0.009999999776482582,
+        "straightnessWeight": 6,
+        "textureSeamWeight": 0.5,
+        "useInputMeshUvs": false,
+        "serializableClassId": "UChartOptions"
+      },
+      "packOptions": {
+        "bilinear": true,
+        "blockAlign": false,
+        "bruteForce": false,
+        "createImage": false,
+        "maxChartSize": 0,
+        "padding": 0,
+        "resolution": 0,
+        "rotateCharts": true,
+        "rotateChartsToAxis": true,
+        "texelsPerUnit": 0,
+        "serializableClassId": "UPackOptions"
+      },
+      "type": "XAtlasPlugin"
+    },
+    {
+      "type": "GradientSvgPlugin",
+      "gradientUnits": "objectBoundingBox",
+      "position1": {
+        "x": 0,
+        "y": 0,
+        "isVector2": true
+      },
+      "position2": {
+        "x": 1,
+        "y": 1,
+        "isVector2": true
+      },
+      "angle": 0,
+      "radius": 0.5,
+      "center": {
+        "x": 0.5,
+        "y": 0.5,
+        "isVector2": true
+      },
+      "focus": {
+        "x": 0.5,
+        "y": 0.5,
+        "isVector2": true
+      },
+      "spreadMethod": "pad",
+      "colors": [
+        {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "isColor": true
+        },
+        {
+          "r": 1,
+          "g": 0,
+          "b": 0,
+          "isColor": true
+        }
+      ],
+      "applyToBackground": false,
+      "autoRefresh": true
+    },
+    {
+      "animation": {
+        "name": "",
+        "access": "",
+        "options": {},
+        "duration": 1000,
+        "delay": 0,
+        "repeat": 1,
+        "repeatType": "mirror",
+        "ease": "easeInOutSine",
+        "updateScene": false,
+        "updateCamera": false,
+        "updateViewer": false,
+        "animSetParallel": true,
+        "animSet": [],
+        "serializableClassId": "AnimationObject"
+      },
+      "type": "AnimationObjectPlugin"
+    },
+    {
+      "enabled": false,
+      "maxRange": 17,
+      "particleSize": 0.35,
+      "particleSpeed": 0.35,
+      "minRangeY": 1,
+      "paused": false,
+      "type": "SnowFallPlugin"
+    },
+    {
+      "enabled": false,
+      "noiseScale": 1.8,
+      "amplitude": 0.5,
+      "paused": false,
+      "type": "WaveGroundPlugin"
+    },
+    {
+      "applyOnLoad": true,
+      "variations": [
+        {
+          "uuid": "Metal 01",
+          "title": "Metal 01",
+          "preview": "generate:sphere",
+          "materials": [
+            {
+              "uuid": "ccf94c80-6374-43b7-897e-a1633e91ac4c",
+              "resource": "materials"
+            },
+            {
+              "uuid": "540c2ba2-205d-40f9-a524-234a46a3eb3c",
+              "resource": "materials"
+            },
+            {
+              "uuid": "f183c0ef-1958-49c6-a872-ce2debbb5551",
+              "resource": "materials"
+            },
+            {
+              "uuid": "96c5f7d7-1758-468a-8a48-06786cef2a17",
+              "resource": "materials"
+            },
+            {
+              "uuid": "bdc2b8a5-8942-4fb8-9a19-85a5844e0e22",
+              "resource": "materials"
+            },
+            {
+              "uuid": "d3d37a56-233f-49c5-9720-615beb48fe18",
+              "resource": "materials"
+            },
+            {
+              "uuid": "4bbac6dd-c907-415f-b2e1-cc275be2dfba",
+              "resource": "materials"
+            },
+            {
+              "uuid": "9b7fae3f-3b75-4f66-89a7-19a4cf1189a5",
+              "resource": "materials"
+            },
+            {
+              "uuid": "f98be501-66f4-4328-be62-a487ad46f6b4",
+              "resource": "materials"
+            },
+            {
+              "uuid": "4076cc2f-a1d3-4efb-982a-7b97c87aace8",
+              "resource": "materials"
+            }
+          ],
+          "selectedIndex": 3,
+          "regex": true
+        },
+        {
+          "uuid": "Gem 01",
+          "title": "Gem 01",
+          "preview": "generate:sphere",
+          "materials": [
+            {
+              "uuid": "cb5bfeb0-defc-4595-9870-0f091499c4ee",
+              "resource": "materials"
+            }
+          ],
+          "regex": true,
+          "selectedIndex": 0
+        },
+        {
+          "uuid": "Gem 02",
+          "title": "Gem 02",
+          "preview": "generate:sphere",
+          "materials": [
+            {
+              "uuid": "38d10c1a-471a-4e1e-a922-929f42e7859d",
+              "resource": "materials"
+            },
+            {
+              "uuid": "f99abe6c-57c5-4c27-814a-383e0e9849ea",
+              "resource": "materials"
+            },
+            {
+              "uuid": "24af840e-0528-41fc-87c3-9a5c8e32ba55",
+              "resource": "materials"
+            },
+            {
+              "uuid": "c3962bf9-95e5-4daa-8634-a2d3b3461956",
+              "resource": "materials"
+            },
+            {
+              "uuid": "fc76c526-f879-41ea-88d1-4a3b71e06d45",
+              "resource": "materials"
+            },
+            {
+              "uuid": "2b0e05ae-b37e-4b93-8bd2-8ee7f154e4a9",
+              "resource": "materials"
+            },
+            {
+              "uuid": "32abeea7-4a58-4d75-8e91-a02724d4241c",
+              "resource": "materials"
+            },
+            {
+              "uuid": "34bda02d-944d-4f14-8a82-cd8388b11fbd",
+              "resource": "materials"
+            },
+            {
+              "uuid": "7c32b1d0-e5fe-4dce-8aa6-b34305af6309",
+              "resource": "materials"
+            },
+            {
+              "uuid": "e51071cb-236c-4c46-981b-911a3b74b2ad",
+              "resource": "materials"
+            },
+            {
+              "uuid": "7f0e1db6-c83a-479d-b34b-d3262ccad7e5",
+              "resource": "materials"
+            },
+            {
+              "uuid": "7355f3ca-c116-4ddb-a362-f0ce5f083414",
+              "resource": "materials"
+            }
+          ],
+          "regex": true,
+          "selectedIndex": 9
+        },
+        {
+          "uuid": "Gem 03",
+          "title": "Gem 03",
+          "preview": "generate:sphere",
+          "materials": [
+            {
+              "uuid": "9a147e76-c397-46ca-80cd-e3a9d20251c1",
+              "resource": "materials"
+            },
+            {
+              "uuid": "8ea50760-6731-432a-8406-f5124636795c",
+              "resource": "materials"
+            },
+            {
+              "uuid": "56959d7d-9b73-41dd-bef5-ffebd225ed5f",
+              "resource": "materials"
+            },
+            {
+              "uuid": "1c7e0d7d-b463-4eb6-a62e-913670897ac9",
+              "resource": "materials"
+            },
+            {
+              "uuid": "40ebfd16-f034-4cc2-a50d-070c193f6cc0",
+              "resource": "materials"
+            },
+            {
+              "uuid": "428fd40c-1ada-46a0-9c33-f4b4df1f5086",
+              "resource": "materials"
+            },
+            {
+              "uuid": "e349a5ab-df12-4f16-a982-4275a0501cf0",
+              "resource": "materials"
+            },
+            {
+              "uuid": "8868acfa-6832-472c-922e-6564a427c4ec",
+              "resource": "materials"
+            },
+            {
+              "uuid": "243eb1b9-0c11-4fb7-acc8-326c98683536",
+              "resource": "materials"
+            },
+            {
+              "uuid": "007b2299-1fc0-4361-b894-4648fb941d56",
+              "resource": "materials"
+            },
+            {
+              "uuid": "8561a086-3632-4cdf-a276-5193e586b1cf",
+              "resource": "materials"
+            },
+            {
+              "uuid": "4f03649f-3ccf-4687-a709-724f07d92227",
+              "resource": "materials"
+            }
+          ],
+          "regex": true,
+          "selectedIndex": 12
+        },
+        {
+          "uuid": "Gem 04",
+          "title": "Gem 04",
+          "preview": "generate:sphere",
+          "materials": [
+            {
+              "uuid": "e197bed8-ffb2-46fe-895e-6335b734e6b6",
+              "resource": "materials"
+            },
+            {
+              "uuid": "c07c3def-e0d1-48b6-be7e-fe69e5b1e3a6",
+              "resource": "materials"
+            },
+            {
+              "uuid": "384254d4-8161-4569-ae3e-f3b455135008",
+              "resource": "materials"
+            },
+            {
+              "uuid": "828a6546-d484-4935-b9da-3615b5691b6f",
+              "resource": "materials"
+            },
+            {
+              "uuid": "a8ea7e07-6d3f-49b8-9760-92098405bba9",
+              "resource": "materials"
+            },
+            {
+              "uuid": "ec69edc1-b17a-444b-a4f1-2983b79681e0",
+              "resource": "materials"
+            },
+            {
+              "uuid": "9388d4a5-f579-47a2-b35a-95f6f9e6454b",
+              "resource": "materials"
+            },
+            {
+              "uuid": "425e861f-f919-4ee1-abea-4963d528318b",
+              "resource": "materials"
+            },
+            {
+              "uuid": "aedc6bf7-bfbd-4105-8049-8ec651393ae0",
+              "resource": "materials"
+            },
+            {
+              "uuid": "42a0726a-df00-43a9-9c3b-39606bd70a07",
+              "resource": "materials"
+            },
+            {
+              "uuid": "17d2485f-d0ee-4b11-b4f6-557e0c6dee04",
+              "resource": "materials"
+            },
+            {
+              "uuid": "f519317f-b639-4d28-a938-fed38a5afc5f",
+              "resource": "materials"
+            }
+          ],
+          "regex": true,
+          "selectedIndex": 1
+        }
+      ],
+      "type": "MaterialConfiguratorPlugin"
+    },
+    {},
+    {
+      "type": "Eternity"
+    },
+    {
+      "type": "Chain"
+    },
+    {
+      "type": "Bracelet"
+    },
+    {
+      "refreshScene": true,
+      "variations": [],
+      "type": "SwitchNodePlugin"
+    },
+    {
+      "enabled": true,
+      "marginSets": [
+        {
+          "name": "Default",
+          "left": 0.1,
+          "right": 0.1,
+          "top": 0.1,
+          "bottom": 0.1,
+          "horizontalAlign": "center",
+          "verticalAlign": "center",
+          "offsetX": 0,
+          "offsetY": 0,
+          "insetLeft": 0,
+          "insetRight": 0,
+          "insetTop": 0,
+          "insetBottom": 0
+        }
+      ],
+      "activeSetIndex": 0,
+      "symmetricH": true,
+      "symmetricV": true,
+      "autoFit": true,
+      "applyOnExport": false,
+      "outputSize": {
+        "width": 1920,
+        "height": 1080
+      },
+      "showGrid": true,
+      "gridType": "lines",
+      "gridDivisions": 6,
+      "type": "WhiteSpacePlugin"
+    }
+  ],
+  "renderManager": {
+    "stableNoise": true,
+    "serializableClassId": "RenderManager"
+  },
+  "scene": {
+    "defaultCamera": {
+      "userData": {
+        "autoNearFar": false
+      },
+      "camControls": {
+        "type": "OrbitControls",
+        "dollyZoom": false,
+        "zoomToCursor": true,
+        "enableDamping": true,
+        "dampingFactor": 0.08,
+        "autoRotate": false,
+        "autoRotateSpeed": 2,
+        "enableZoom": true,
+        "zoomSpeed": 0.15,
+        "maxZoomSpeed": 0.2,
+        "enableRotate": true,
+        "rotateSpeed": 2,
+        "enablePan": true,
+        "panSpeed": 1,
+        "autoPushTarget": false,
+        "autoPullTarget": false,
+        "minDistance": 0.35,
+        "maxDistance": 1000,
+        "minZoom": 0.01,
+        "maxZoom": 1000,
+        "minPolarAngle": 0,
+        "maxPolarAngle": 3.145,
+        "minAzimuthAngle": -10000,
+        "maxAzimuthAngle": 10000,
+        "clampMin": {
+          "x": -10000,
+          "y": -10000,
+          "z": -10000,
+          "isVector3": true
+        },
+        "clampMax": {
+          "x": 10000,
+          "y": 10000,
+          "z": 10000,
+          "isVector3": true
+        },
+        "screenSpacePanning": true,
+        "keyPanSpeed": 7
+      },
+      "camOptions": {
+        "type": "PerspectiveCamera",
+        "aspect": "auto",
+        "focus": 10,
+        "fov": 25,
+        "zoom": 1,
+        "frustumSize": 1,
+        "top": 1,
+        "bottom": -1,
+        "left": -1,
+        "right": 1,
+        "controlsMode": "orbit",
+        "controlsEnabled": true
+      },
+      "position": {
+        "x": -25.692135793045523,
+        "y": -46.57073510037663,
+        "z": 134.39948762676062,
+        "isVector3": true
+      },
+      "target": {
+        "x": -0.45755901923751463,
+        "y": 0.07457924750750067,
+        "z": 2.3913683519436546,
+        "isVector3": true
+      }
+    },
+    "environmentIntensity": 1,
+    "fixedEnvMapDirection": true,
+    "backgroundIntensity": 1,
+    "environmentRotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "order": "XYZ",
+      "isEuler": true
+    },
+    "backgroundRotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "order": "XYZ",
+      "isEuler": true
+    },
+    "environment": {
+      "uuid": "2dfd0c7d-e4bd-4041-8fa5-82ade4f9d560",
+      "resource": "textures"
+    },
+    "textureSlots": {},
+    "background": null,
+    "backgroundColor": {
+      "r": 0.9559733532482866,
+      "g": 0.9559733532482866,
+      "b": 0.9559733532482866,
+      "isColor": true
+    },
+    "envMapIntensity": 1
+  },
+  "resources": {
+    "geometries": {},
+    "materials": {
+      "9d849fdc-928b-407d-a135-db2f49c8d0c8": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "9d849fdc-928b-407d-a135-db2f49c8d0c8",
+        "type": "MeshStandardMaterial2",
+        "name": "BaseGroundMaterial",
+        "color": 16777215,
+        "roughness": 0.1,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "alphaMap": {
+          "uuid": "c671b340-6990-4810-9c51-98ded306dba4",
+          "resource": "textures"
+        },
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "blending": 0,
+        "opacity": 0.4,
+        "transparent": true,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "runtimeMaterial": true,
+          "renderToDepth": true,
+          "postTonemap": false,
+          "ssaoDisabled": true,
+          "sscsDisabled": true,
+          "ssreflDisabled": true,
+          "ssreflNonPhysical": true,
+          "gMapMode": "aoMap",
+          "ALPHA_I_RGBA_PACKING": false,
+          "_0ca8ae15-e9a9-4b78-901a-3b80e7e6c31d_version": 1,
+          "_bbf06924-4784-4fba-a4dc-82f8e769fe31_version": 1,
+          "_b3930774-6365-4d4a-8c9b-1262f37c63ed_version": 1,
+          "_d338a0d8-3eab-4815-8c35-acc987b4bf61_version": 1,
+          "_dbd0a236-762b-400e-946d-5357a9184775_version": 1,
+          "_924c200e-cbc2-43c2-9a3e-20b5a39ff84c_version": 1,
+          "enableLUT": true,
+          "_1330dca6-50c1-4ad5-9ddf-fdbc76d67b52_version": 6,
+          "_79f96ea4-ec72-4356-a3d1-892f70a308cb_version": 4,
+          "_dcefbebb-1554-4227-acb7-0880988f0fe4_version": 9,
+          "_0f5c4465-2b63-44d6-9b3d-e8806dd9c552_version": 6,
+          "_526d341b-b6ee-4846-8618-8c9bfafc3706_version": 3,
+          "_c3a1706d-5328-47a8-a71c-eff8f660dfb1_version": 1,
+          "_3af7e85a-937b-4b28-a02d-69270737da2e_version": 1,
+          "_557deb3e-5004-4acf-b4ce-e13668eb7633_version": 1,
+          "_37c50b9f-062c-4a2d-ab71-bac34d5d14f9_version": 1,
+          "_ba696b80-1440-4a42-ab65-660b3579f0af_version": 1,
+          "_d7cf1500-e61c-4a9b-820e-ce8c1806a6e3_version": 1,
+          "_574dfb31-59c1-42c2-9db4-9e4bc8d3d612_version": 1,
+          "_8d0b7e71-3be8-4445-a674-3c04cbccb714_version": 1,
+          "_a5e3f2b6-2c7c-42b6-8c39-2175397fab46_version": 1,
+          "_28bf8030-850d-4037-ba0d-07eb748cf9fd_version": 1,
+          "_182caea6-3a61-4d51-a0b7-271d892fdc7d_version": 1,
+          "_9a376e0e-7c97-4677-85b7-8867226d6b4a_version": 1,
+          "_0cc5741e-8bac-4434-875c-4b3db120bea9_version": 1,
+          "_b256468d-05c6-4d0c-b060-50d26473329f_version": 1,
+          "_060a124a-1b7d-4cf1-8cc6-ebc401ac8d33_version": 1,
+          "_3d1ee1bf-1d7c-4b8c-9170-3caf38a942f1_version": 1,
+          "_6ce09e38-d70f-4cae-9c96-5a35d29cae4b_version": 1,
+          "LUTPlugin1": {
+            "enable": false,
+            "index": 0
+          },
+          "_b5e836b7-d8f7-484c-8b44-cdb7e4830c83_version": 1,
+          "_737fcca1-7d3d-433f-9053-2a44578b1c63_version": 9,
+          "_c84e26b9-7de8-41b0-829f-5352b5567f96_version": 1,
+          "_d0c49473-35df-4557-8e77-9df27b01b72a_version": 1,
+          "_cc06b6b6-bf90-431a-b1e5-26d1a5bb9e86_version": 1,
+          "_ee10e944-26e6-4a2c-b9e6-6dc2d956d68b_version": 1,
+          "_99fc134b-191e-4c1d-8f1b-a53d513f591b_version": 1,
+          "_5d4d5434-9e1c-4bff-85f1-4a19a55ac239_version": 1,
+          "_55c29cce-dcd1-4530-aec3-721dcd9f4180_version": 1,
+          "_aa0e530e-6100-4063-be62-cee6dec09b39_version": 1,
+          "_7726fee6-8a15-4db3-b9b0-0c1e971b9d4b_version": 1,
+          "_76565647-6df3-46f4-8978-c8e0f34eb822_version": 1,
+          "_7daf8bb9-f976-48b1-8458-d5fd5a9cf692_version": 1,
+          "_7145d859-fdad-45b1-af25-d51d08ba56b0_version": 1,
+          "_7e32bab3-df75-4434-8cc8-013202b49d54_version": 1,
+          "_91e01c97-6c4b-4596-b554-2f7993399a34_version": 1,
+          "_d4fddeb5-dbd0-442c-bc99-05b00eb77c91_version": 1,
+          "_941c5e76-81b2-43e0-938a-4a37976fb7b2_version": 1,
+          "_4cfc85e5-864c-47bd-9848-1395a8f557cd_version": 1,
+          "_d5290f11-5580-4f90-9e91-ea71e7912431_version": 1,
+          "_54f86e18-2e0c-477b-b6aa-a91ddaadbe71_version": 1,
+          "_d77f1e0f-d79f-4a86-9772-da870deefe19_version": 1,
+          "_b7aeb3e6-3460-49ec-9de9-b8d5ef268686_version": 2,
+          "_5a4c55b3-5fbd-479d-bc58-8279603ef6b3_version": 1,
+          "_387ab4ba-485d-4b70-9f16-41caa07f2b6d_version": 1,
+          "_c32bf93f-19b5-4bc5-8256-42a65ab8ca3a_version": 1,
+          "_48bd9d53-321d-4cd8-b4ed-99283e2d6dfa_version": 3,
+          "_4662c763-fdb9-4d3f-9050-233be3ca472e_version": 1,
+          "_07a7554d-0fba-466f-b8dc-8dd782218e1f_version": 1,
+          "_376e6f25-bb17-4818-afac-0b6c157b62d7_version": 1,
+          "_cab978fa-5eb1-4b79-9461-add6c38b3a07_version": 1,
+          "_46a9e9f1-e394-4141-a1d2-f7d52677aed0_version": 1,
+          "_a30c2d4e-c9a8-44f7-81e4-392b0e57c657_version": 1,
+          "_4334817d-159a-4453-9e7e-ed3e11db79df_version": 1,
+          "_4cb36fb6-0602-4bc0-966e-a01f47f75df6_version": 1,
+          "_2464ed5c-b92e-40d2-8398-efdfff81e41a_version": 1,
+          "_7a060e64-fa5e-48fb-a536-e2328c8b8f2e_version": 5,
+          "_c49bea25-c782-418d-9c4e-2f03281063ca_version": 23,
+          "_8448a6b1-a38a-4cc9-9037-a7f47f3b0598_version": 6,
+          "_67712192-1fe1-4571-910e-c813998dd6bd_version": 4,
+          "_1ed7e963-b37a-44a9-9f3b-c635448332ed_version": 2,
+          "_260262c6-a537-4f5b-8801-c370f625b28a_version": 1,
+          "_86b43b5d-f327-451e-99cc-6a11140d3699_version": 2,
+          "_7ce9de72-5791-4431-acc1-367fd0ea9b37_version": 2,
+          "_3e69ba78-e4ac-4dfe-9a44-fbb49e14ce42_version": 4,
+          "_a94977ac-c249-431f-8503-ccd0186c30a5_version": 1,
+          "_3cff6f03-9c12-4144-8a5f-32cf32bcd309_version": 4,
+          "_e9256686-0d46-4dee-8cf3-928308d9d45d_version": 1,
+          "_bc0cadc5-ebb5-4ec8-951a-7d15d228c6cf_version": 1,
+          "_24b20795-79af-4e03-b85b-1d16fb340a70_version": 1,
+          "_564c43a8-31de-4f25-a6f7-3b6ee4600c6e_version": 1,
+          "_3dc93534-84a6-44f3-96dc-ddff4e365013_version": 1,
+          "_e5d63aec-93ea-4dc2-a2a3-ecaa992386b3_version": 1,
+          "_5204f210-4231-4b30-b079-10847c831b6e_version": 1,
+          "_3d6a0795-aada-4253-9e25-2d3723732ccf_version": 1,
+          "_092a037c-3255-4ca8-b894-e8260aa498ed_version": 1,
+          "_6506d1ea-de86-4cfb-b1f0-261b584d4a39_version": 1,
+          "_531646fd-bef4-469c-b79d-6a296d8458ce_version": 1,
+          "_163fcd57-78cd-4a41-a519-6b4694bc1f5b_version": 1,
+          "_87351ff5-46c0-4fe9-a5dc-e7b623c5e958_version": 1,
+          "_fc90c628-824b-4428-a35c-0a87a432b429_version": 1,
+          "_d83d0ce6-6f2b-4f2e-bb2d-20a2ba1940db_version": 1,
+          "_54e8fc58-4c02-4cfb-9440-75452b323b17_version": 1,
+          "_c7367e85-ce31-406f-a15c-e4cf5b031cd1_version": 1,
+          "_6816f4f1-09d9-48c6-be97-6f560cf1caf5_version": 1,
+          "_8bea9dd4-7823-4dbe-8d2e-e230a07cc11d_version": 1,
+          "_bc621615-48bf-450f-b9b8-677a40b5c3b6_version": 1,
+          "_fcf2ca5e-cd9e-4c44-a4c6-402db47cbe4e_version": 1,
+          "_63f7390f-76f9-452f-8870-fee283d5d3f7_version": 1,
+          "_bf558311-646d-4292-aa15-dde37374fe76_version": 1,
+          "_5ba31308-3d0e-45d5-b5bf-db0a4003edd6_version": 1,
+          "_3c9ffadb-0f4e-40ff-98e1-9c3acc4a9533_version": 1,
+          "_24479529-2432-41fd-bd48-6a6db173f035_version": 1,
+          "_e291b90e-08f1-4f61-bd56-7ac24666c036_version": 1,
+          "_d43f176e-f953-410f-a018-8a303e5ce7f1_version": 1,
+          "_51ed6ac1-2139-4dbb-a90a-1d435b4fda4f_version": 1,
+          "_ef7bbf4e-881f-455c-88dd-07620cb6ef37_version": 1,
+          "_2fe2188a-8c59-4c03-a587-216baa0a25a7_version": 1,
+          "_9a77765c-043f-458d-998d-7390c56870e3_version": 1,
+          "_63655a57-d3df-4a0d-a193-2b51726f88d3_version": 1,
+          "_9ac7e56f-815a-43db-b06e-9557725d62ee_version": 1,
+          "_dcad5d97-713a-4969-af07-64e095f3c954_version": 1,
+          "_4a8dbcff-4b6e-434c-a618-728ffdb49706_version": 3,
+          "_f7073032-a843-4425-acf7-fb2b940a16d2_version": 1,
+          "_418c7a44-1106-4725-94cd-25c8f8893f5b_version": 1,
+          "_c3d5e692-6752-41d0-ba58-a6f0248b4105_version": 1,
+          "_7fd2c652-5673-4ee8-8db5-1f68f805280f_version": 1,
+          "_eb022343-df42-4a07-b6e4-0370de36ef31_version": 1,
+          "_7650a42e-da76-428b-9cdf-ec29cf9af64b_version": 1,
+          "_7a0db6b7-6da2-4378-a2b1-823fab260f6e_version": 1,
+          "_80a824f7-7271-48d6-9b02-d9d647b699be_version": 1,
+          "_3c98a117-506c-406b-aad8-e0f2723dc2f3_version": 1,
+          "_57faf09d-12a3-4fcb-af8b-e8977127f023_version": 2,
+          "_cdf5057a-b79f-4e35-b676-f828e9e6989e_version": 1,
+          "_0ef249e8-3e37-4e76-b884-652084f81baf_version": 1,
+          "_bd15128b-0d1d-4dd3-ab8a-49bd1758f460_version": 1,
+          "_d1de81f6-1d8d-46a0-bea7-fc1611308f52_version": 1,
+          "_807e81d8-6048-4257-af81-27e74e396364_version": 2,
+          "_c8c7bda5-5ce3-4679-a23f-75c016f0bc2b_version": 1,
+          "_ee113cae-21fe-483c-8cdf-4f2de96ac1f4_version": 1,
+          "_9967f555-384d-4508-94cf-bfd26b6517ed_version": 3,
+          "_8faab281-60f4-4032-86ee-0cb902620f3a_version": 1,
+          "_869a6e4c-71cd-4917-9d3e-456763b5b6cd_version": 1,
+          "_86bf0dd1-79fb-4410-bf0d-67893d9d8468_version": 1,
+          "_67575b29-0c63-47fb-bcf0-ed269395b378_version": 1,
+          "_464f97c3-9ad6-459d-bbb9-58be252008f7_version": 1,
+          "_3ef30a37-fb14-4be1-9068-f235be88d97a_version": 1,
+          "_9777e87c-9409-487c-ba93-450faef3367a_version": 1,
+          "_b133b711-c420-47da-820e-39a074517d89_version": 2,
+          "_b5621c3e-be86-4076-a107-e817c30ca832_version": 1,
+          "_f3c859f5-7dbb-4e51-b3b5-755128d22324_version": 1,
+          "_35f4944c-7ae3-46b2-847c-44b08602b575_version": 3,
+          "_fab85ccc-34b6-46fc-bb68-21e1f422e480_version": 6,
+          "_a140d7bf-4741-454e-9585-6e3b78a5d1c9_version": 1,
+          "_2a5ab184-48ee-43d6-a729-5d8bdc343a2d_version": 1,
+          "_dfedf009-5d44-48b0-92cc-367fa1c89728_version": 1,
+          "_2383d7c6-eac8-44fd-ac05-45e8c19a59a3_version": 26,
+          "_d84ddf20-2e71-4252-b8ba-510e91e935ff_version": 49,
+          "_92ca15ed-63d6-4962-9208-b9698f7a6291_version": 3,
+          "_faf2f58b-54b9-4807-a0c0-cdb56d0bfeb4_version": 3,
+          "_a5e63e88-40ff-4109-bad5-af4026c65c65_version": 3,
+          "_64d89aa6-4195-4934-98c8-ba6ed8598220_version": 1,
+          "_3a0a50fc-153b-4ed7-9148-42367760b4a1_version": 7,
+          "_6bd0c9d2-a483-463f-8f5f-5a914e8d3fcf_version": 8,
+          "_597a00c8-5c23-44aa-abae-53a8aab948e4_version": 1,
+          "_42ac4f9e-0104-4a1a-8f3e-a55553fddd2f_version": 1,
+          "_605f1452-50b2-4677-865a-65303ad3d6b1_version": 1,
+          "_001235e8-2dab-43ad-8389-adbb7509cdcb_version": 8,
+          "_979f9b9c-98e7-40e0-a893-04180fc6fc6f_version": 1,
+          "_ddf717cc-c3f0-4a21-9b88-611fbbeca5de_version": 2,
+          "_ce4e4a8e-f103-4411-8065-5e80b4b6ac39_version": 1,
+          "_a4ce71aa-8355-47f4-adb9-164f73853530_version": 1,
+          "_2fdadffb-7930-41fc-94bc-8bc4ca82e0c0_version": 1,
+          "_6d3a8b37-a3c5-4f38-9b36-ddb6a8fe35af_version": 1,
+          "_6a1c9c7a-540b-4c03-a257-4ec4134ed4ea_version": 1,
+          "_21a6a930-73fe-4180-9bcf-bbc3940e2572_version": 1,
+          "_4fd59601-7a13-403d-a203-08a864b1d89f_version": 1,
+          "_dcbcf59a-2ce5-4cef-a4db-58af526eebd1_version": 1,
+          "_9bb02205-a871-4403-a48f-498fcf13768d_version": 1,
+          "_37ed8ae6-b464-4dd7-8bef-aa1c4550223f_version": 1,
+          "_766e5ba4-b413-4959-8d2b-0f1d9e67124c_version": 1,
+          "_c3d86a69-9b8e-4914-a6e9-57a1533b3f37_version": 1,
+          "_48434c64-c89e-407d-89a2-4d27860a9f1e_version": 1,
+          "_822d43c1-6d55-4444-a282-37136c157250_version": 1,
+          "_2e357c8b-f041-4a47-b3f0-100fd8b3efdb_version": 1,
+          "MAP_I_RGBA_PACKING": false,
+          "_f81c6293-066a-425d-879e-74052d7ee8b3_version": 1,
+          "_59b7afe5-64d8-4808-9538-d8d5efb90a9e_version": 1,
+          "_f41312dd-95ca-4c45-9380-4cc9e53e4b77_version": 1,
+          "_b7415c24-413c-46eb-a14c-425734aae03a_version": 1,
+          "_2b26ff42-b0ac-4c23-bc2b-a25185d37f83_version": 1,
+          "_eaee0493-c3bc-46c2-8424-0deb704ac4a6_version": 1,
+          "_fc28851b-b389-46a2-8c6e-b7b0bf4abcc4_version": 1,
+          "_b1ad0ba9-4583-4e88-9b3c-b60ee5b68395_version": 1,
+          "_ee79b6ae-7973-4fed-a9c0-77085b94e350_version": 1,
+          "_d6080886-547f-4f5e-9c49-9a33264cdaad_version": 1,
+          "_7dbcd16e-7a5f-4883-88b0-82ca3329f473_version": 1,
+          "_2a197489-cb0c-44c4-aaff-8e24a0772ec4_version": 1,
+          "_7c9d475c-7172-4e35-8925-496c44ca9f59_version": 1,
+          "_8537df7b-a5d6-4ac7-a272-e6f02020a288_version": 1,
+          "_5db1d365-e5c7-4d19-a9a6-04c025b8d537_version": 1,
+          "_4b4f80fb-05f6-430f-b5d9-d5eb1759e747_version": 1,
+          "_68b7f8b4-f454-4eff-bbf1-e5be3e20e682_version": 1,
+          "_85678770-9d7b-41b0-b822-04a20548268d_version": 1,
+          "_ef8f04a5-a9e3-42b5-bced-46b32087a0ab_version": 1,
+          "_f4e58852-f3f1-43c8-8ea0-32f546e224a9_version": 1,
+          "_5c64e3f4-b923-4b45-9f5b-09a95c6a4488_version": 1,
+          "_e3b33674-3d03-4c73-aa1b-3860f6d300f8_version": 1,
+          "_17032699-1dff-4b8f-8b79-74c6430647dc_version": 1,
+          "_f93e408e-9fad-4fc4-9c13-bd73f3e57654_version": 1,
+          "_2a3afcf2-4099-486d-aae4-e7351dad2ee8_version": 1,
+          "_9d38c241-6fdb-47ab-b51b-ba9dd276244d_version": 1,
+          "_9191e528-4566-4c8f-8a99-08dd802b1ac1_version": 1,
+          "_5a21584e-345a-44c9-ac96-033734fef6d3_version": 1,
+          "_d9c19bab-8126-48e6-8e2e-f47d759bb562_version": 1,
+          "_16e42fed-74d2-4a67-bd7e-dc9e23635ada_version": 1,
+          "_ba7b744a-9b71-49e7-959e-735512e998e1_version": 1,
+          "_fc71eaa4-2576-4ff3-ab63-5db58a4c7a2e_version": 1,
+          "_c590d4e5-9cee-451f-b7b6-18d465f90005_version": 1,
+          "_fd292c82-f068-4752-a805-18190002cab2_version": 1,
+          "_a14ab37d-ae8e-4a19-b4b7-bef9a23ec599_version": 1,
+          "_e5b9f418-68eb-418d-8218-eacb6453a6d9_version": 1,
+          "_7679a6bc-ce80-43ae-a8bf-7ee5853ac33b_version": 1,
+          "_bbda6338-d3b2-4b02-b535-c59a433b2554_version": 1,
+          "_ea9f431f-b4ec-42f1-a79d-cd28011c2062_version": 1,
+          "_4a02e05d-c8b6-4ab8-b0d2-ad04753d80d8_version": 1,
+          "_c6c41e72-b24d-4874-b8ac-a2f002b4ffa3_version": 1,
+          "_3bd79cf8-ca5f-4bd4-bd16-d72db7f898c0_version": 1,
+          "_928bb1a1-57d4-4472-bc8b-4fca3b63ce08_version": 1,
+          "_953d2a6d-d0f9-4710-be9b-4e09f6dc5295_version": 1,
+          "_e41e03db-b06b-4265-9eff-3757f59f8bfb_version": 1,
+          "_dcd2e28d-206c-4a9f-b0e9-7e3079268a70_version": 1,
+          "_4bc1779b-2164-4ce8-9968-704acac3002a_version": 1,
+          "uuid": "9d849fdc-928b-407d-a135-db2f49c8d0c8"
+        }
+      },
+      "ccf94c80-6374-43b7-897e-a1633e91ac4c": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "ccf94c80-6374-43b7-897e-a1633e91ac4c",
+        "type": "MeshStandardMaterial2",
+        "name": "9K Yellow Gold",
+        "color": 14396507,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "9K Yellow Gold",
+          "uuid": "ccf94c80-6374-43b7-897e-a1633e91ac4c"
+        }
+      },
+      "540c2ba2-205d-40f9-a524-234a46a3eb3c": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "540c2ba2-205d-40f9-a524-234a46a3eb3c",
+        "type": "MeshStandardMaterial2",
+        "name": "14K Yellow Gold",
+        "color": 14855244,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "14K Yellow Gold",
+          "uuid": "540c2ba2-205d-40f9-a524-234a46a3eb3c"
+        }
+      },
+      "f183c0ef-1958-49c6-a872-ce2debbb5551": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "f183c0ef-1958-49c6-a872-ce2debbb5551",
+        "type": "MeshStandardMaterial2",
+        "name": "18K Yellow Gold",
+        "color": 15709776,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "18K Yellow Gold",
+          "uuid": "f183c0ef-1958-49c6-a872-ce2debbb5551"
+        }
+      },
+      "96c5f7d7-1758-468a-8a48-06786cef2a17": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "96c5f7d7-1758-468a-8a48-06786cef2a17",
+        "type": "MeshStandardMaterial2",
+        "name": "9K White Gold",
+        "color": 12829893,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_2_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "9K White Gold",
+          "uuid": "96c5f7d7-1758-468a-8a48-06786cef2a17"
+        }
+      },
+      "bdc2b8a5-8942-4fb8-9a19-85a5844e0e22": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "bdc2b8a5-8942-4fb8-9a19-85a5844e0e22",
+        "type": "MeshStandardMaterial2",
+        "name": "14K White Gold",
+        "color": 12960446,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_2_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "14K White Gold",
+          "uuid": "bdc2b8a5-8942-4fb8-9a19-85a5844e0e22"
+        }
+      },
+      "d3d37a56-233f-49c5-9720-615beb48fe18": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "d3d37a56-233f-49c5-9720-615beb48fe18",
+        "type": "MeshStandardMaterial2",
+        "name": "18K White Gold",
+        "color": 13091511,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_2_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "18K White Gold",
+          "uuid": "d3d37a56-233f-49c5-9720-615beb48fe18"
+        }
+      },
+      "4bbac6dd-c907-415f-b2e1-cc275be2dfba": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "4bbac6dd-c907-415f-b2e1-cc275be2dfba",
+        "type": "MeshStandardMaterial2",
+        "name": "9K Rose Gold",
+        "color": 13865583,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "9K Rose Gold",
+          "uuid": "4bbac6dd-c907-415f-b2e1-cc275be2dfba"
+        }
+      },
+      "9b7fae3f-3b75-4f66-89a7-19a4cf1189a5": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "9b7fae3f-3b75-4f66-89a7-19a4cf1189a5",
+        "type": "MeshStandardMaterial2",
+        "name": "14K Rose Gold",
+        "color": 13867119,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "14K Rose Gold",
+          "uuid": "9b7fae3f-3b75-4f66-89a7-19a4cf1189a5"
+        }
+      },
+      "f98be501-66f4-4328-be62-a487ad46f6b4": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "f98be501-66f4-4328-be62-a487ad46f6b4",
+        "type": "MeshStandardMaterial2",
+        "name": "18K Rose Gold",
+        "color": 13868143,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "18K Rose Gold",
+          "uuid": "f98be501-66f4-4328-be62-a487ad46f6b4"
+        }
+      },
+      "4076cc2f-a1d3-4efb-982a-7b97c87aace8": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "Material",
+          "generator": "Material.toJSON"
+        },
+        "uuid": "4076cc2f-a1d3-4efb-982a-7b97c87aace8",
+        "type": "MeshStandardMaterial2",
+        "name": "Platinum",
+        "color": 12631739,
+        "roughness": 0,
+        "metalness": 1,
+        "sheen": 0,
+        "sheenColor": 0,
+        "sheenRoughness": 1,
+        "emissive": 0,
+        "specularIntensity": 1,
+        "specularColor": 16777215,
+        "clearcoat": 0,
+        "clearcoatRoughness": 0,
+        "dispersion": 0,
+        "iridescence": 0,
+        "iridescenceIOR": 1.3,
+        "iridescenceThicknessRange": [
+          100,
+          400
+        ],
+        "anisotropy": 0,
+        "anisotropyRotation": 0,
+        "envMapRotation": [
+          0,
+          0,
+          0,
+          "XYZ"
+        ],
+        "envMapIntensity": 1,
+        "reflectivity": 0.49999999999999983,
+        "transmission": 0,
+        "thickness": 0,
+        "attenuationDistance": 0,
+        "attenuationColor": 16777215,
+        "side": 2,
+        "blendColor": 0,
+        "fog": false,
+        "userData": {
+          "rootPath": "metal/gold-white-750.pmat",
+          "gltfExtensions": {},
+          "cloneId": "0_1_2_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Platinum",
+          "uuid": "4076cc2f-a1d3-4efb-982a-7b97c87aace8"
+        }
+      },
+      "cb5bfeb0-defc-4595-9870-0f091499c4ee": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "White Lab Diamond",
+        "uuid": "cb5bfeb0-defc-4595-9870-0f091499c4ee",
+        "color": 16777215,
+        "envMapIntensity": 3.5,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1,
+        "reflectivity": 0.4,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1",
+          "label": "White Lab Diamond",
+          "cloneCount": 0,
+          "uuid": "cb5bfeb0-defc-4595-9870-0f091499c4ee"
+        },
+        "type": "DiamondMaterial"
+      },
+      "38d10c1a-471a-4e1e-a922-929f42e7859d": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Amethyst",
+        "uuid": "38d10c1a-471a-4e1e-a922-929f42e7859d",
+        "color": 14256115,
+        "envMapIntensity": 1.1999999999999995,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.2999999999999998,
+        "reflectivity": 0.3,
+        "refractiveIndex": 1.5499999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://playground.ijewel3d.com/assets/materials/gem/gem-gem-amethist.dmat",
+          "cloneId": "0_1_3_1_1",
+          "cloneCount": 0,
+          "label": "Natural Amethyst",
+          "uuid": "38d10c1a-471a-4e1e-a922-929f42e7859d"
+        },
+        "type": "DiamondMaterial"
+      },
+      "f99abe6c-57c5-4c27-814a-383e0e9849ea": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "White Lab Diamond",
+        "uuid": "f99abe6c-57c5-4c27-814a-383e0e9849ea",
+        "color": 16777215,
+        "envMapIntensity": 3.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.4,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_1_1",
+          "label": "White Lab Diamond",
+          "cloneCount": 0,
+          "uuid": "f99abe6c-57c5-4c27-814a-383e0e9849ea"
+        },
+        "type": "DiamondMaterial"
+      },
+      "24af840e-0528-41fc-87c3-9a5c8e32ba55": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Zambian Lab Emerald",
+        "uuid": "24af840e-0528-41fc-87c3-9a5c8e32ba55",
+        "color": 5232051,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 7.182839392716467e-19,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": -0.30000000000000004,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_emerald_2_4e52dc6733.dmat?localhost",
+          "cloneId": "0_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Zambian Lab Emerald",
+          "uuid": "24af840e-0528-41fc-87c3-9a5c8e32ba55"
+        },
+        "type": "DiamondMaterial"
+      },
+      "c3962bf9-95e5-4daa-8634-a2d3b3461956": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Moonstone",
+        "uuid": "c3962bf9-95e5-4daa-8634-a2d3b3461956",
+        "color": 13161727,
+        "envMapIntensity": 5,
+        "envMapIndex": 1,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 0.85,
+        "absorptionFactor": 1.4,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.9099999999999997,
+        "rayBounces": 3,
+        "diamondOrientedEnvMap": 1,
+        "boostFactors": {
+          "x": 1.65,
+          "y": 1.5,
+          "z": 1.6,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_thinFilmLayer": {
+            "hasThinFilm": true,
+            "baseLayerFactors": [
+              0.3,
+              0.6,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.19999999999999998,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.6585554695277072
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/alexandrit_0a0ace1963.dmat?localhost",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Moonstone",
+          "_gemInclusions": {
+            "hasInclusions": true,
+            "blurRadius": 0.15,
+            "surfaceRoughness": 0.3656071480884722,
+            "clampFlag": false,
+            "useInclusion": false,
+            "surfaceScale": 1,
+            "mapScale": 1,
+            "bumpScale": 0.1,
+            "inclusionScale": 1,
+            "normalScale": 0,
+            "variableBlur": 0,
+            "variableParam1": 1,
+            "variableParam2": 1,
+            "variableParam3": 1
+          },
+          "uuid": "c3962bf9-95e5-4daa-8634-a2d3b3461956"
+        },
+        "type": "DiamondMaterial"
+      },
+      "fc76c526-f879-41ea-88d1-4a3b71e06d45": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pigeon Blood Lab Ruby",
+        "uuid": "fc76c526-f879-41ea-88d1-4a3b71e06d45",
+        "color": 14762076,
+        "envMapIntensity": 0.6999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.5,
+          "y": 0.7,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_ruby_2_539554ebc7.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Pigeon Blood Lab Ruby",
+          "uuid": "fc76c526-f879-41ea-88d1-4a3b71e06d45"
+        },
+        "type": "DiamondMaterial"
+      },
+      "2b0e05ae-b37e-4b93-8bd2-8ee7f154e4a9": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Peridot",
+        "uuid": "2b0e05ae-b37e-4b93-8bd2-8ee7f154e4a9",
+        "color": 15068161,
+        "envMapIntensity": 2.3199999999999994,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0.008700000000000001,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.51,
+        "reflectivity": 0.5,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 11,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 3,
+          "y": 2.8,
+          "z": 3,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://heirest.ijewel3d.com/files/peridot_1785361435021_d175eec338.dmat?h=ijewel3d.com",
+          "renderToDepth": true,
+          "cloneId": "0_4_1_1_1_1_1_1_1_1_1_2_1_1",
+          "label": "Natural Peridot",
+          "cloneCount": 0,
+          "uuid": "2b0e05ae-b37e-4b93-8bd2-8ee7f154e4a9"
+        },
+        "type": "DiamondMaterial"
+      },
+      "32abeea7-4a58-4d75-8e91-a02724d4241c": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Royal Blue Lab Sapphire",
+        "uuid": "32abeea7-4a58-4d75-8e91-a02724d4241c",
+        "color": 6992359,
+        "envMapIntensity": 0.8999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.5999999999999999,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1.2,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_sapphire_2_0c9c1d5101.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Royal Blue Lab Sapphire",
+          "uuid": "32abeea7-4a58-4d75-8e91-a02724d4241c"
+        },
+        "type": "DiamondMaterial"
+      },
+      "34bda02d-944d-4f14-8a82-cd8388b11fbd": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pink Natural Tourmaline",
+        "uuid": "34bda02d-944d-4f14-8a82-cd8388b11fbd",
+        "color": 16758208,
+        "envMapIntensity": 2.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.1,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_2_1_1_1",
+          "label": "Pink Natural Tourmaline",
+          "cloneCount": 0,
+          "uuid": "34bda02d-944d-4f14-8a82-cd8388b11fbd"
+        },
+        "type": "DiamondMaterial"
+      },
+      "7c32b1d0-e5fe-4dce-8aa6-b34305af6309": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Citrine",
+        "uuid": "7c32b1d0-e5fe-4dce-8aa6-b34305af6309",
+        "color": 16772540,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 1.0430812778187276e-10,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 5,
+        "reflectivity": 0.22,
+        "refractiveIndex": 1.6599999999999997,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.3,
+          "y": 1.2,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_baseMaterial": "c809f883-9763-4771-acfc-83a44fcdb77d",
+          "_thinFilmLayer": {
+            "hasThinFilm": false,
+            "baseLayerFactors": [
+              0,
+              0.63,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7599999999999999,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.5,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.5355908164169844
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/gem_cabachon_sapphire_yellow_ea119ad516.dmat?localhost",
+          "cloneId": "0_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Citrine",
+          "uuid": "7c32b1d0-e5fe-4dce-8aa6-b34305af6309"
+        },
+        "type": "DiamondMaterial"
+      },
+      "e51071cb-236c-4c46-981b-911a3b74b2ad": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Sky Blue Natural Topaz",
+        "uuid": "e51071cb-236c-4c46-981b-911a3b74b2ad",
+        "color": 49899,
+        "envMapIntensity": 2.6399999999999992,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Sky Blue Natural Topaz",
+          "uuid": "e51071cb-236c-4c46-981b-911a3b74b2ad"
+        },
+        "type": "DiamondMaterial"
+      },
+      "7f0e1db6-c83a-479d-b34b-d3262ccad7e5": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Aquamarine",
+        "uuid": "7f0e1db6-c83a-479d-b34b-d3262ccad7e5",
+        "color": 14743293,
+        "envMapIntensity": 2.05,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Aquamarine",
+          "uuid": "7f0e1db6-c83a-479d-b34b-d3262ccad7e5"
+        },
+        "type": "DiamondMaterial"
+      },
+      "7355f3ca-c116-4ddb-a362-f0ce5f083414": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Garnet",
+        "uuid": "7355f3ca-c116-4ddb-a362-f0ce5f083414",
+        "color": 13252721,
+        "envMapIntensity": 1.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.4,
+        "reflectivity": 0.32,
+        "refractiveIndex": 2.8299999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 2,
+          "y": 2,
+          "z": 0.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "gem/ruby-2.dmat",
+          "renderToDepth": true,
+          "_baseMaterial": "ae34ce6c-09e7-4063-8246-3c2efd031fb3",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Garnet",
+          "uuid": "7355f3ca-c116-4ddb-a362-f0ce5f083414"
+        },
+        "type": "DiamondMaterial"
+      },
+      "9a147e76-c397-46ca-80cd-e3a9d20251c1": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Amethyst",
+        "uuid": "9a147e76-c397-46ca-80cd-e3a9d20251c1",
+        "color": 14256115,
+        "envMapIntensity": 1.1999999999999995,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.2999999999999998,
+        "reflectivity": 0.3,
+        "refractiveIndex": 1.5499999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://playground.ijewel3d.com/assets/materials/gem/gem-gem-amethist.dmat",
+          "cloneId": "0_1_3_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Amethyst",
+          "uuid": "9a147e76-c397-46ca-80cd-e3a9d20251c1"
+        },
+        "type": "DiamondMaterial"
+      },
+      "8ea50760-6731-432a-8406-f5124636795c": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "White Lab Diamond",
+        "uuid": "8ea50760-6731-432a-8406-f5124636795c",
+        "color": 16777215,
+        "envMapIntensity": 3.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.4,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_1_1_1",
+          "label": "White Lab Diamond",
+          "cloneCount": 0,
+          "uuid": "8ea50760-6731-432a-8406-f5124636795c"
+        },
+        "type": "DiamondMaterial"
+      },
+      "56959d7d-9b73-41dd-bef5-ffebd225ed5f": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Zambian Lab Emerald",
+        "uuid": "56959d7d-9b73-41dd-bef5-ffebd225ed5f",
+        "color": 5232051,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 7.182839392716467e-19,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": -0.30000000000000004,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_emerald_2_4e52dc6733.dmat?localhost",
+          "cloneId": "0_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Zambian Lab Emerald",
+          "uuid": "56959d7d-9b73-41dd-bef5-ffebd225ed5f"
+        },
+        "type": "DiamondMaterial"
+      },
+      "1c7e0d7d-b463-4eb6-a62e-913670897ac9": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Moonstone",
+        "uuid": "1c7e0d7d-b463-4eb6-a62e-913670897ac9",
+        "color": 13161727,
+        "envMapIntensity": 5,
+        "envMapIndex": 1,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 0.85,
+        "absorptionFactor": 1.4,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.9099999999999997,
+        "rayBounces": 3,
+        "diamondOrientedEnvMap": 1,
+        "boostFactors": {
+          "x": 1.65,
+          "y": 1.5,
+          "z": 1.6,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_thinFilmLayer": {
+            "hasThinFilm": true,
+            "baseLayerFactors": [
+              0.3,
+              0.6,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.19999999999999998,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.6585554695277072
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/alexandrit_0a0ace1963.dmat?localhost",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Moonstone",
+          "_gemInclusions": {
+            "hasInclusions": true,
+            "blurRadius": 0.15,
+            "surfaceRoughness": 0.3656071480884722,
+            "clampFlag": false,
+            "useInclusion": false,
+            "surfaceScale": 1,
+            "mapScale": 1,
+            "bumpScale": 0.1,
+            "inclusionScale": 1,
+            "normalScale": 0,
+            "variableBlur": 0,
+            "variableParam1": 1,
+            "variableParam2": 1,
+            "variableParam3": 1
+          },
+          "uuid": "1c7e0d7d-b463-4eb6-a62e-913670897ac9"
+        },
+        "type": "DiamondMaterial"
+      },
+      "40ebfd16-f034-4cc2-a50d-070c193f6cc0": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pigeon Blood Lab Ruby",
+        "uuid": "40ebfd16-f034-4cc2-a50d-070c193f6cc0",
+        "color": 14762076,
+        "envMapIntensity": 0.6999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.5,
+          "y": 0.7,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_ruby_2_539554ebc7.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Pigeon Blood Lab Ruby",
+          "uuid": "40ebfd16-f034-4cc2-a50d-070c193f6cc0"
+        },
+        "type": "DiamondMaterial"
+      },
+      "428fd40c-1ada-46a0-9c33-f4b4df1f5086": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Peridot",
+        "uuid": "428fd40c-1ada-46a0-9c33-f4b4df1f5086",
+        "color": 15068161,
+        "envMapIntensity": 2.3199999999999994,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0.008700000000000001,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.51,
+        "reflectivity": 0.5,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 11,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 3,
+          "y": 2.8,
+          "z": 3,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://heirest.ijewel3d.com/files/peridot_1785361435021_d175eec338.dmat?h=ijewel3d.com",
+          "renderToDepth": true,
+          "cloneId": "0_4_1_1_1_1_1_1_1_1_1_2_1_1_1",
+          "label": "Natural Peridot",
+          "cloneCount": 0,
+          "uuid": "428fd40c-1ada-46a0-9c33-f4b4df1f5086"
+        },
+        "type": "DiamondMaterial"
+      },
+      "e349a5ab-df12-4f16-a982-4275a0501cf0": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Royal Blue Lab Sapphire",
+        "uuid": "e349a5ab-df12-4f16-a982-4275a0501cf0",
+        "color": 6992359,
+        "envMapIntensity": 0.8999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.5999999999999999,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1.2,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_sapphire_2_0c9c1d5101.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Royal Blue Lab Sapphire",
+          "uuid": "e349a5ab-df12-4f16-a982-4275a0501cf0"
+        },
+        "type": "DiamondMaterial"
+      },
+      "8868acfa-6832-472c-922e-6564a427c4ec": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pink Natural Tourmaline",
+        "uuid": "8868acfa-6832-472c-922e-6564a427c4ec",
+        "color": 16758208,
+        "envMapIntensity": 2.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.1,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_2_1_1_1_1",
+          "label": "Pink Natural Tourmaline",
+          "cloneCount": 0,
+          "uuid": "8868acfa-6832-472c-922e-6564a427c4ec"
+        },
+        "type": "DiamondMaterial"
+      },
+      "243eb1b9-0c11-4fb7-acc8-326c98683536": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Citrine",
+        "uuid": "243eb1b9-0c11-4fb7-acc8-326c98683536",
+        "color": 16772540,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 1.0430812778187276e-10,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 5,
+        "reflectivity": 0.22,
+        "refractiveIndex": 1.6599999999999997,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.3,
+          "y": 1.2,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_baseMaterial": "c809f883-9763-4771-acfc-83a44fcdb77d",
+          "_thinFilmLayer": {
+            "hasThinFilm": false,
+            "baseLayerFactors": [
+              0,
+              0.63,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7599999999999999,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.5,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.5355908164169844
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/gem_cabachon_sapphire_yellow_ea119ad516.dmat?localhost",
+          "cloneId": "0_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Citrine",
+          "uuid": "243eb1b9-0c11-4fb7-acc8-326c98683536"
+        },
+        "type": "DiamondMaterial"
+      },
+      "007b2299-1fc0-4361-b894-4648fb941d56": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Sky Blue Natural Topaz",
+        "uuid": "007b2299-1fc0-4361-b894-4648fb941d56",
+        "color": 49899,
+        "envMapIntensity": 2.6399999999999992,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Sky Blue Natural Topaz",
+          "uuid": "007b2299-1fc0-4361-b894-4648fb941d56"
+        },
+        "type": "DiamondMaterial"
+      },
+      "8561a086-3632-4cdf-a276-5193e586b1cf": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Gem 02_0_4_1_1_1_1_1_1_1_1_1",
+        "uuid": "8561a086-3632-4cdf-a276-5193e586b1cf",
+        "color": 14743293,
+        "envMapIntensity": 2.05,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Aquamarine",
+          "uuid": "8561a086-3632-4cdf-a276-5193e586b1cf"
+        },
+        "type": "DiamondMaterial"
+      },
+      "4f03649f-3ccf-4687-a709-724f07d92227": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Gem 02_0_2_1_1_1_1_1_1_1_1_1_1_1",
+        "uuid": "4f03649f-3ccf-4687-a709-724f07d92227",
+        "color": 13252721,
+        "envMapIntensity": 1.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.4,
+        "reflectivity": 0.32,
+        "refractiveIndex": 2.8299999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 2,
+          "y": 2,
+          "z": 0.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "gem/ruby-2.dmat",
+          "renderToDepth": true,
+          "_baseMaterial": "ae34ce6c-09e7-4063-8246-3c2efd031fb3",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1_1_1",
+          "cloneCount": 0,
+          "label": "Natural Garnet",
+          "uuid": "4f03649f-3ccf-4687-a709-724f07d92227"
+        },
+        "type": "DiamondMaterial"
+      },
+      "e197bed8-ffb2-46fe-895e-6335b734e6b6": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Amethyst",
+        "uuid": "e197bed8-ffb2-46fe-895e-6335b734e6b6",
+        "color": 14256115,
+        "envMapIntensity": 1.1999999999999995,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.2999999999999998,
+        "reflectivity": 0.3,
+        "refractiveIndex": 1.5499999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://playground.ijewel3d.com/assets/materials/gem/gem-gem-amethist.dmat",
+          "cloneId": "0_1_3_1_1_2",
+          "cloneCount": 0,
+          "label": "Natural Amethyst",
+          "uuid": "e197bed8-ffb2-46fe-895e-6335b734e6b6"
+        },
+        "type": "DiamondMaterial"
+      },
+      "c07c3def-e0d1-48b6-be7e-fe69e5b1e3a6": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "White Lab Diamond",
+        "uuid": "c07c3def-e0d1-48b6-be7e-fe69e5b1e3a6",
+        "color": 16777215,
+        "envMapIntensity": 3.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.4,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_1_1_2",
+          "label": "White Lab Diamond",
+          "cloneCount": 0,
+          "uuid": "c07c3def-e0d1-48b6-be7e-fe69e5b1e3a6"
+        },
+        "type": "DiamondMaterial"
+      },
+      "384254d4-8161-4569-ae3e-f3b455135008": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Zambian Lab Emerald",
+        "uuid": "384254d4-8161-4569-ae3e-f3b455135008",
+        "color": 5232051,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 7.182839392716467e-19,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": -0.30000000000000004,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_emerald_2_4e52dc6733.dmat?localhost",
+          "cloneId": "0_1_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Zambian Lab Emerald",
+          "uuid": "384254d4-8161-4569-ae3e-f3b455135008"
+        },
+        "type": "DiamondMaterial"
+      },
+      "828a6546-d484-4935-b9da-3615b5691b6f": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Moonstone",
+        "uuid": "828a6546-d484-4935-b9da-3615b5691b6f",
+        "color": 13161727,
+        "envMapIntensity": 5,
+        "envMapIndex": 1,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 0.85,
+        "absorptionFactor": 1.4,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.9099999999999997,
+        "rayBounces": 3,
+        "diamondOrientedEnvMap": 1,
+        "boostFactors": {
+          "x": 1.65,
+          "y": 1.5,
+          "z": 1.6,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_thinFilmLayer": {
+            "hasThinFilm": true,
+            "baseLayerFactors": [
+              0.3,
+              0.6,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.19999999999999998,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.6585554695277072
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/alexandrit_0a0ace1963.dmat?localhost",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Natural Moonstone",
+          "_gemInclusions": {
+            "hasInclusions": true,
+            "blurRadius": 0.15,
+            "surfaceRoughness": 0.3656071480884722,
+            "clampFlag": false,
+            "useInclusion": false,
+            "surfaceScale": 1,
+            "mapScale": 1,
+            "bumpScale": 0.1,
+            "inclusionScale": 1,
+            "normalScale": 0,
+            "variableBlur": 0,
+            "variableParam1": 1,
+            "variableParam2": 1,
+            "variableParam3": 1
+          },
+          "uuid": "828a6546-d484-4935-b9da-3615b5691b6f"
+        },
+        "type": "DiamondMaterial"
+      },
+      "a8ea7e07-6d3f-49b8-9760-92098405bba9": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pigeon Blood Lab Ruby",
+        "uuid": "a8ea7e07-6d3f-49b8-9760-92098405bba9",
+        "color": 14762076,
+        "envMapIntensity": 0.6999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.7999999999999998,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.5,
+          "y": 0.7,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_ruby_2_539554ebc7.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Pigeon Blood Lab Ruby",
+          "uuid": "a8ea7e07-6d3f-49b8-9760-92098405bba9"
+        },
+        "type": "DiamondMaterial"
+      },
+      "ec69edc1-b17a-444b-a4f1-2983b79681e0": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Peridot",
+        "uuid": "ec69edc1-b17a-444b-a4f1-2983b79681e0",
+        "color": 15068161,
+        "envMapIntensity": 2.3199999999999994,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0.008700000000000001,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.51,
+        "reflectivity": 0.5,
+        "refractiveIndex": 2.5999999999999996,
+        "rayBounces": 11,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 3,
+          "y": 2.8,
+          "z": 3,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://heirest.ijewel3d.com/files/peridot_1785361435021_d175eec338.dmat?h=ijewel3d.com",
+          "renderToDepth": true,
+          "cloneId": "0_4_1_1_1_1_1_1_1_1_1_2_1_1_2",
+          "label": "Natural Peridot",
+          "cloneCount": 0,
+          "uuid": "ec69edc1-b17a-444b-a4f1-2983b79681e0"
+        },
+        "type": "DiamondMaterial"
+      },
+      "9388d4a5-f579-47a2-b35a-95f6f9e6454b": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Royal Blue Lab Sapphire",
+        "uuid": "9388d4a5-f579-47a2-b35a-95f6f9e6454b",
+        "color": 6992359,
+        "envMapIntensity": 0.8999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 1.734723475976807e-18,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 1.5999999999999999,
+        "reflectivity": 0.2,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1.2,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_sapphire_2_0c9c1d5101.dmat",
+          "cloneId": "0_1_1_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Royal Blue Lab Sapphire",
+          "uuid": "9388d4a5-f579-47a2-b35a-95f6f9e6454b"
+        },
+        "type": "DiamondMaterial"
+      },
+      "425e861f-f919-4ee1-abea-4963d528318b": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Pink Natural Tourmaline",
+        "uuid": "425e861f-f919-4ee1-abea-4963d528318b",
+        "color": 16758208,
+        "envMapIntensity": 2.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.9999999999999999,
+        "reflectivity": 0.1,
+        "refractiveIndex": 2.6,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/1_gem_diamond_white_2_45a2728698.dmat",
+          "cloneId": "0_1_1_1_2_1_1_1_2_1_1_1_2",
+          "label": "Pink Natural Tourmaline",
+          "cloneCount": 0,
+          "uuid": "425e861f-f919-4ee1-abea-4963d528318b"
+        },
+        "type": "DiamondMaterial"
+      },
+      "aedc6bf7-bfbd-4105-8049-8ec651393ae0": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Natural Citrine",
+        "uuid": "aedc6bf7-bfbd-4105-8049-8ec651393ae0",
+        "color": 16772540,
+        "envMapIntensity": 0.9999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 1.0430812778187276e-10,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 5,
+        "reflectivity": 0.22,
+        "refractiveIndex": 1.6599999999999997,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1.3,
+          "y": 1.2,
+          "z": 1,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "_baseMaterial": "c809f883-9763-4771-acfc-83a44fcdb77d",
+          "_thinFilmLayer": {
+            "hasThinFilm": false,
+            "baseLayerFactors": [
+              0,
+              0.63,
+              1,
+              0.9
+            ],
+            "noiseLayerFactors": [
+              0.7599999999999999,
+              0.5,
+              0.9,
+              0.7
+            ],
+            "colorNoiseParams": [
+              0.5,
+              0.5,
+              0.5,
+              0.7
+            ],
+            "filmFactor": 0.5355908164169844
+          },
+          "rootPath": "https://packs.ijewel3d.com/files/gem_cabachon_sapphire_yellow_ea119ad516.dmat?localhost",
+          "cloneId": "0_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Natural Citrine",
+          "uuid": "aedc6bf7-bfbd-4105-8049-8ec651393ae0"
+        },
+        "type": "DiamondMaterial"
+      },
+      "42a0726a-df00-43a9-9c3b-39606bd70a07": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Sky Blue Natural Topaz",
+        "uuid": "42a0726a-df00-43a9-9c3b-39606bd70a07",
+        "color": 49899,
+        "envMapIntensity": 2.6399999999999992,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Sky Blue Natural Topaz",
+          "uuid": "42a0726a-df00-43a9-9c3b-39606bd70a07"
+        },
+        "type": "DiamondMaterial"
+      },
+      "17d2485f-d0ee-4b11-b4f6-557e0c6dee04": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Gem 02_0_4_1_1_1_1_1_1_1_1_2",
+        "uuid": "17d2485f-d0ee-4b11-b4f6-557e0c6dee04",
+        "color": 14743293,
+        "envMapIntensity": 2.05,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 0.82,
+        "reflectivity": 0.5,
+        "refractiveIndex": 1.5699999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 1,
+          "y": 1.5,
+          "z": 1.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "https://packs.ijewel3d.com/files/gem_aquamarin_6b8608140b.dmat?localhost",
+          "cloneId": "0_4_1_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Natural Aquamarine",
+          "uuid": "17d2485f-d0ee-4b11-b4f6-557e0c6dee04"
+        },
+        "type": "DiamondMaterial"
+      },
+      "f519317f-b639-4d28-a938-fed38a5afc5f": {
+        "metadata": {
+          "version": 4.6001,
+          "type": "DiamondMaterial",
+          "generator": "DiamondMaterial.toJSON"
+        },
+        "name": "Gem 02_0_2_1_1_1_1_1_1_1_1_1_1_2",
+        "uuid": "f519317f-b639-4d28-a938-fed38a5afc5f",
+        "color": 13252721,
+        "envMapIntensity": 1.4999999999999996,
+        "envMapIndex": 0,
+        "envMapRotationOffset": 0,
+        "envMapRotationOffsetX": 0,
+        "envMapRotationOffsetY": 0,
+        "envMapRotationOffsetZ": 0,
+        "dispersion": 0,
+        "squashFactor": 0.98,
+        "geometryFactor": 0.5,
+        "gammaFactor": 1,
+        "absorptionFactor": 2.4,
+        "reflectivity": 0.32,
+        "refractiveIndex": 2.8299999999999996,
+        "rayBounces": 5,
+        "diamondOrientedEnvMap": 0,
+        "boostFactors": {
+          "x": 2,
+          "y": 2,
+          "z": 0.5,
+          "isVector3": true
+        },
+        "transmission": 0,
+        "isDiamondMaterialParameters": true,
+        "userData": {
+          "separateEnvMapIntensity": true,
+          "rootPath": "gem/ruby-2.dmat",
+          "renderToDepth": true,
+          "_baseMaterial": "ae34ce6c-09e7-4063-8246-3c2efd031fb3",
+          "cloneId": "0_2_1_1_1_1_1_1_1_1_1_1_2",
+          "cloneCount": 0,
+          "label": "Natural Garnet",
+          "uuid": "f519317f-b639-4d28-a938-fed38a5afc5f"
+        },
+        "type": "DiamondMaterial"
+      }
+    },
+    "textures": {
+      "c671b340-6990-4810-9c51-98ded306dba4": {
+        "metadata": {
+          "version": 4.6,
+          "type": "Texture",
+          "generator": "Texture.toJSON"
+        },
+        "uuid": "c671b340-6990-4810-9c51-98ded306dba4",
+        "name": "",
+        "image": "3a822d67-52de-41ea-85c5-336eaea6c8d3",
+        "mapping": 300,
+        "channel": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "wrap": [
+          1001,
+          1001
+        ],
+        "format": 1023,
+        "internalFormat": null,
+        "type": 1009,
+        "colorSpace": "srgb-linear",
+        "encoding": 3000,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "premultiplyAlpha": false,
+        "unpackAlignment": 4,
+        "userData": {
+          "rootPath": "https://demo.realvwr.com/media/files/2/ground-alphamap.jpg"
+        }
+      },
+      "561f534f-5245-4b2d-ae42-6588b4497184": {
+        "metadata": {
+          "version": 4.6,
+          "type": "Texture",
+          "generator": "Texture.toJSON"
+        },
+        "uuid": "561f534f-5245-4b2d-ae42-6588b4497184",
+        "name": "https://packs.ijewel3d.com/files/env_gem_002_be2643e1ec.exr?ijhdr=53188",
+        "image": "793290b3-b9f1-484b-baad-80d9a9f35a2d",
+        "mapping": 300,
+        "channel": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "wrap": [
+          1001,
+          1001
+        ],
+        "format": 1023,
+        "internalFormat": null,
+        "type": 1016,
+        "colorSpace": "srgb-linear",
+        "encoding": 3000,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "anisotropy": 1,
+        "flipY": false,
+        "generateMipmaps": true,
+        "premultiplyAlpha": false,
+        "unpackAlignment": 1,
+        "userData": {
+          "rootPath": "https://packs.ijewel3d.com/files/env_gem_002_be2643e1ec.exr?ijhdr=53188"
+        }
+      },
+      "2dfd0c7d-e4bd-4041-8fa5-82ade4f9d560": {
+        "metadata": {
+          "version": 4.6,
+          "type": "Texture",
+          "generator": "Texture.toJSON"
+        },
+        "uuid": "2dfd0c7d-e4bd-4041-8fa5-82ade4f9d560",
+        "name": "https://packs.ijewel3d.com/files/env_metal_002_b13098083b.exr?ijhdr=16009",
+        "image": "8e768887-cff4-4723-8bba-94d314524d07",
+        "mapping": 303,
+        "channel": 0,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "wrap": [
+          1001,
+          1001
+        ],
+        "format": 1023,
+        "internalFormat": null,
+        "type": 1016,
+        "colorSpace": "srgb-linear",
+        "encoding": 3000,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "anisotropy": 1,
+        "flipY": false,
+        "generateMipmaps": true,
+        "premultiplyAlpha": false,
+        "unpackAlignment": 1,
+        "userData": {
+          "rootPath": "https://packs.ijewel3d.com/files/env_metal_002_b13098083b.exr?ijhdr=16009"
+        }
+      }
+    },
+    "images": {},
+    "shapes": {},
+    "skeletons": {},
+    "animations": {},
+    "extras": {}
+  }
+}
